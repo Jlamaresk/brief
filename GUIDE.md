@@ -53,6 +53,39 @@ Le rendu affiche les champs dans cet ordre :
 - Uniquement les **3 prochains jours** (le jour de l'édition et les 2 suivants). `when` vaut par exemple « Lun. 7 déc. ».
 - Champs : `when`, `time` (heure française), `tag`, `title`, `text`, `watch` (ce qu'il faut regarder, court), `impact`, `why`, `src`. Prévoir 4 à 8 rendez-vous vraiment importants.
 
+## Vérification obligatoire avant publication
+Rien ne part en ligne sans ces deux contrôles. Ils sont faits si possible par un agent de vérification indépendant, qui n'a pas rédigé l'édition.
+
+### 1. Exactitude : tout doit être vrai
+- **Chaque fait** (qui, quoi, quand, où) est confirmé par la source citée. Rouvre la page avec WebFetch pour le vérifier ; une source qui ne dit pas ce qu'on lui fait dire est remplacée.
+- **Chaque chiffre** (montants, pourcentages, bilans humains, cours, scores, classements) est vérifié mot pour mot dans une source. Les chiffres importants (lead, essentiel, chiffres clés) sont confirmés par **deux sources indépendantes**.
+- **Chiffres clés :** les 8 cours sont ceux de la clôture de la dernière séance (pas un cours en séance). La variation affichée est cohérente avec la valeur de la veille.
+- **Sport :** chaque score et chaque classement est vérifié avec fetch_sports_data ou un site officiel (ligue, fédération).
+- **Dates et noms :** la date de l'événement est bien celle de la veille (pas un article ancien recyclé). Les noms, fonctions et titres sont actuels (vérifier qui occupe le poste aujourd'hui).
+- **Agenda :** chaque rendez-vous est confirmé à la bonne date et à la bonne heure française.
+- **Mise en contexte :** aucune affirmation de mémoire non vérifiée.
+- **En cas de doute :** on retire l'info ou le chiffre plutôt que de publier quelque chose d'incertain. Si deux sources se contredisent, on l'écrit.
+
+### 2. Exhaustivité : aucun événement marquant oublié
+- Compare l'édition à **au moins 5 récapitulatifs indépendants** de la veille, par exemple :
+  - la page « Portail:Actualité » de Wikipédia (fr) et « Portal:Current events » (en) pour la date d'hier ;
+  - les unes de Reuters, AP (Associated Press), AFP (Agence France-Presse) via franceinfo ou Le Monde, BBC et Al Jazeera.
+- Tout événement présent dans au moins deux de ces récapitulatifs doit figurer dans l'édition. S'il manque, ajoute-le en remplaçant l'info la moins importante de sa rubrique.
+- Passe en revue chaque catégorie de « gros événement » et vérifie qu'aucun n'est oublié :
+  - guerre ou attaque ;
+  - catastrophe naturelle ou accident majeur ;
+  - élection ou changement de gouvernement ;
+  - décès d'une personnalité ;
+  - décision de banque centrale ;
+  - krach ou envolée de marché ;
+  - gros résultat ou rachat d'entreprise ;
+  - annonce IA ou tech majeure ;
+  - grand résultat sportif (finale, record, titre) ;
+  - événement culturel majeur.
+- Vérifie spécifiquement les régions souvent oubliées : Asie, Afrique, Amérique latine.
+
+`build.py` fait en plus des contrôles automatiques de forme : les 8 libellés de chiffres clés, le signe des variations, les liens des sources, les renvois de l'essentiel et les titres en double. Il refuse de publier si un contrôle échoue.
+
 ## Publication
 ```
 python3 build.py edition.json   # vérifie les champs, archive l'édition précédente, écrit index.html

@@ -18,6 +18,28 @@ for i,x in enumerate(new['sport']):
         if f not in x: sys.exit(f'sport[{i}] : champ "{f}" manquant')
 for e in new['essentiel']:
     if not e.get('t') or not e.get('ref'): sys.exit('essentiel : chaque point doit avoir t et ref')
+# --- Contrôles automatiques supplémentaires ---
+errs=[]
+LAB=['CAC 40','S&P 500','Nasdaq','Dow Jones','Brent','Or (once)','Bitcoin','Ether']
+if [f.get('l') for f in new['figs']]!=LAB: errs.append('figs : il faut exactement ces 8 libellés, dans cet ordre : '+', '.join(LAB))
+for f in new['figs']:
+    if not re.search(r'\d',str(f.get('v',''))): errs.append(f"figs {f.get('l')} : valeur manquante")
+    if not re.match(r'^[+\-−]\s?\d',str(f.get('c','')).strip()): errs.append(f"figs {f.get('l')} : variation sans signe (+ ou -)")
+allt=[new['lead'].get('title','')]+[x.get('title','') for k in ['monde','france','eco','tech','science','culture','sport','agenda'] for x in new[k]]
+for e in new['essentiel']:
+    if e['ref']!='lead' and not any(e['ref'] in t for t in allt): errs.append(f"essentiel : la ref « {e['ref']} » ne correspond à aucun titre")
+def srcs(x,where):
+    for s_ in x.get('src',[]) or []:
+        if not str(s_.get('u','')).startswith('http'): errs.append(f"{where} : source sans lien valide")
+for k in ['monde','france','eco','tech','science','culture','sport']:
+    for x in new[k]:
+        srcs(x,f"{k} « {x.get('title','')[:40]} »")
+        if k!='sport' and not x.get('src'): errs.append(f"{k} « {x.get('title','')[:40]} » : aucune source")
+titles=[t.strip().lower() for t in allt]
+d=[t for t in set(titles) if titles.count(t)>1]
+if d: errs.append('titres en double : '+' | '.join(d))
+if len(new['monde'])<5: errs.append('monde : moins de 5 infos, vérifie qu\'aucun événement majeur ne manque')
+if errs: sys.exit('Contrôles échoués :\n- '+'\n- '.join(errs))
 cur=open(os.path.join(D,'index.html')).read()
 arch={}
 m=re.search(r'<script id="brief-archive" type="application/json">(.*?)</script>',cur,re.S)
