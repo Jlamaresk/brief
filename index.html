@@ -342,7 +342,7 @@ const LS={get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v??d}c
 let READ=LS.get('brief-read',{}),FAV=LS.get('brief-fav',[]),favMode=false;
 const key=x=>(x._ed||D.date)+'|'+x.title;const isFav=x=>FAV.some(f=>f.k===key(x));
 let D,all,lead,filt='all',cur=-1,last=null;
-const card=(x,i)=>'<button class="card c-'+x.cat+(x.lead?' lead':'')+(READ[key(x)]?' read':'')+'" data-i="'+i+'">'+(READ[key(x)]&&!x.lead?'<span class="readm">✓ Lu</span>':'')+(x.lead?globe:'')+'<span class="tag">'+esc(x.tag)+'</span><h3>'+esc(x.title)+'</h3><p>'+esc(x.lead?x.text:teaser(x))+'</p>'+(x.impact?'<div class="imp"><b>Impact</b> '+esc(x.impact)+'</div>':'')+(x.strat?'<span class="strat-b">Lecture stratégie</span>':'')+'<span class="more">Lire →</span></button>';
+const card=(x,i)=>'<button class="card c-'+x.cat+(x.lead?' lead':'')+(READ[key(x)]?' read':'')+'" data-i="'+i+'">'+(READ[key(x)]&&!x.lead?'<span class="readm">✓ Lu</span>':'')+(x.lead?globe:'')+'<span class="tag">'+esc(x.tag)+'</span><h3>'+esc(x.title)+'</h3><p>'+esc(x.lead?x.text:teaser(x))+'</p>'+(x.impact&&x.lead?'<div class="imp"><b>Impact</b> '+esc(x.impact)+'</div>':'')+'<span class="more">Lire →</span></button>';
 const load=d=>{D=d;all=[];lead=Object.assign({cat:'monde',lead:1},D.lead,{tag:D.lead.kicker});all.push(lead);for(const [k] of CATS)for(const x of (D[k]||[]))all.push(Object.assign({cat:k},x));
  document.getElementById('dt').textContent=D.date;document.getElementById('sub').textContent=D.period;
  const chips=document.getElementById('chips');
