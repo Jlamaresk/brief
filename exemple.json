@@ -440,6 +440,10 @@
      "n": "Stars and Stripes",
      "u": "https://www.stripes.com/branches/army/2026-10-06/hasan-firing-squad-execution-23068990.html"
     }
+   ],
+   "geo": [
+    39.3,
+    -94.9
    ]
   },
   {
@@ -487,7 +491,11 @@
       "À Doha, l'Iran dit avoir ouvert un dialogue avec les pays du Golfe ; les Gardiens de la révolution revendiquent l'explosion de cinq pétroliers."
      ]
     ]
-   }
+   },
+   "geo": [
+    25.29,
+    51.53
+   ]
   },
   {
    "tag": "Israël",
@@ -509,7 +517,11 @@
    "strat": {
     "c": "Géopolitique",
     "t": "Un changement de Premier ministre en Israël pourrait modifier la stratégie au Liban et face à l'Iran, ainsi que la relation avec l'administration Trump. Mais sans majorité claire, le scénario le plus probable à court terme reste l'instabilité, voire de nouvelles élections."
-   }
+   },
+   "geo": [
+    31.77,
+    35.21
+   ]
   },
   {
    "tag": "Ukraine",
@@ -556,7 +568,11 @@
       "Circulation coupée sur le barrage de Kaniv ; pour la CIA, pas de paix avant le printemps."
      ]
     ]
-   }
+   },
+   "geo": [
+    50.45,
+    30.52
+   ]
   },
   {
    "tag": "Liban",
@@ -574,6 +590,10 @@
      "n": "Times of Israel",
      "u": "https://www.timesofisrael.com/liveblog-december-05-2026/"
     }
+   ],
+   "geo": [
+    33.89,
+    35.5
    ]
   },
   {
@@ -588,6 +608,10 @@
      "n": "Afreeque (revue de presse)",
      "u": "https://afreeque.com/fr/news/jour/2026-12-05"
     }
+   ],
+   "geo": [
+    13.5,
+    2.1
    ]
   },
   {
@@ -602,6 +626,10 @@
      "n": "Afreeque (revue de presse)",
      "u": "https://afreeque.com/fr/news/jour/2026-12-05"
     }
+   ],
+   "geo": [
+    39.93,
+    32.86
    ]
   },
   {
@@ -620,6 +648,10 @@
      "n": "Euronews",
      "u": "https://fr.euronews.com/video/2026/12/05/linfo-du-jour-5-decembre-2026-matin"
     }
+   ],
+   "geo": [
+    10.48,
+    -66.9
    ]
   }
  ],
