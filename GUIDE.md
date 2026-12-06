@@ -1,0 +1,52 @@
+# Le Brief — guide de rédaction de l'édition quotidienne
+
+Le site est construit par `build.py` à partir de `template.html` et d'un fichier JSON d'édition. **Ne jamais modifier `template.html` ni écrire `index.html` à la main.** Le schéma exact est celui de `exemple.json` : le recopier champ par champ.
+
+## Principes
+- Tout en français. Chaque abréviation est développée à sa première apparition dans chaque fiche, par exemple « Fed (Réserve fédérale américaine) » ou « Md$ (milliards de dollars) ».
+- Ne rater **aucune** des plus grosses actus de la veille, dans le monde entier : Asie, Afrique, Amériques, Moyen-Orient et Europe, pas seulement l'Europe et les États-Unis.
+- Les faits doivent être sourcés et vérifiés par recherche web. Ne rien inventer : si un chiffre n'est pas confirmé, ne pas le mettre.
+- Le style est express et clair.
+
+## Structure de l'édition
+- `date` : par exemple « Lundi 7 décembre 2026 ». `period` : par exemple « Actu du dimanche 6 décembre ».
+- `lead` : la plus grosse info du jour (kicker, title, text, ctx, impact, why, src, et éventuellement strat).
+- `figs` : 8 chiffres clés (CAC 40, S&P 500, Nasdaq, Dow Jones, Brent, euro/dollar, bitcoin, or…), chacun au format `{"l","v","c"}` où c est la variation en % avec un signe. `figsNote` précise l'heure de clôture des cours.
+- `essentiel` : **L'essentiel en 60 secondes**, 6 à 8 points d'une phrase. Ils couvrent les plus grosses infos de toutes les rubriques. `ref` vaut "lead" ou un morceau du titre de la fiche correspondante.
+- Rubriques avec fiches complètes : `monde` (6 à 8), `france` (4 à 6), `eco` (3 à 5), `tech` (4 à 6), `science` (2 à 4), `culture` (2 à 4).
+
+### Fiche standard
+Le rendu affiche les champs dans cet ordre :
+1. `ctx` — **La mise en contexte** : quelqu'un qui ne connaît RIEN au sujet doit tout comprendre. Elle explique qui sont les acteurs, ce que sont les institutions, d'où vient l'histoire et les notions techniques. Compter 3 à 6 phrases.
+2. `text` — **Ce qui s'est passé** : les faits précis de la veille.
+3. `impact` — une phrase d'impact, affichée dans la case et en tête de la fiche.
+4. `why` — **L'impact** détaillé : conséquences concrètes et suite probable.
+5. `fil` (facultatif) — **Le fil de l'histoire** : `{"t":"titre","items":[["date","événement"],…]}`, à utiliser pour les feuilletons en cours (guerres, crises, élections, bulle IA…).
+6. `strat` (facultatif) — **Lecture stratégie** : `{"c":"Business|Géopolitique|Éco & marchés|Concept","t":"…"}`. Elle donne une lecture business, géopolitique, éco ou d'un concept clé (sans se limiter à des notions de cours). L'ajouter sur 1 fiche sur 3 environ, quand elle apporte vraiment quelque chose.
+7. `src` — `[{"n":"Nom du média","u":"URL"}]`, avec au moins 1 source.
+
+### Contenu des rubriques
+- **monde** : les infos les plus importantes et marquantes du monde entier.
+- **france** : politique, société, économie française.
+- **eco** (Éco, business & marchés) : macroéconomie, marchés, et **business** (rachats, fusions-acquisitions, résultats d'entreprises, levées de fonds, nominations de patrons, faillites).
+- **tech** (Tech, IA & crypto) : couverture forte de l'IA, des grandes entreprises tech, des cryptos et de la régulation.
+- **science** (Science & santé) : découvertes, espace, médecine, santé publique. **Pas de climat.**
+- **culture** (Culture & médias) : cinéma, séries, musique, streaming, médias, expos, ET **influenceurs / créateurs de contenu** (grands événements comme le Crunch Creator, le GP Explorer ou des galas de boxe, grosses annonces, polémiques majeures, collaborations marquantes).
+
+### Sport (`sport`)
+- **Une fiche par sport, uniquement s'il y a eu un moment marquant.** Pas de fiche pour un sport sans actu.
+- Sports habituels : Foot, Basket (NBA), F1, Tennis (seulement s'il y a une actu). On ajoute une fiche bonus pour un événement vraiment marquant dans un autre sport (Six Nations, UFC, JO, Tour de France…).
+- **Pas de mise en contexte pédagogique** : pas de champ ctx pour le sport.
+- Format : `blocks` contient des blocs `{"h":"Nom de la compétition","res":[["Équipe A","2-1","Équipe B",0]],"key":"À retenir","tables":[…]}`. Le dernier nombre vaut 0 si A gagne, 2 si B gagne, -1 en cas de nul. `next` donne le prochain rendez-vous.
+- **Foot** : un bloc par championnat qui a joué parmi Ligue 1, Premier League, Liga, Serie A et Bundesliga, plus la Ligue des champions et les autres coupes européennes s'il y a eu des matchs. Chaque bloc a des résultats et un classement (top et bas de tableau, format de `exemple.json`).
+- Utiliser les données sportives officielles (scores, classements) et vérifier chaque score.
+
+### Agenda (`agenda`) — « À surveiller »
+- Uniquement les **3 prochains jours** (le jour de l'édition et les 2 suivants). `when` vaut par exemple « Lun. 7 déc. ».
+- Champs : `when`, `time` (heure française), `tag`, `title`, `text`, `watch` (ce qu'il faut regarder, court), `impact`, `why`, `src`. Prévoir 4 à 8 rendez-vous vraiment importants.
+
+## Publication
+```
+python3 build.py edition.json   # vérifie les champs, archive l'édition précédente, écrit index.html
+git add index.html && git commit -m "Brief du <date>" && git -c push.negotiate=true push origin HEAD:main
+```
