@@ -34,7 +34,7 @@ Le rendu affiche les champs dans cet ordre :
 7. `src` — `[{"n":"Nom du média","u":"URL"}]`, avec au moins 1 source.
 
 ### Contenu des rubriques
-- **monde** : les infos les plus importantes et marquantes du monde entier. Chaque fiche monde a un champ `geo` : `[latitude, longitude]` du lieu principal de l'info (la capitale ou la ville concernée, par exemple `[25.29, 51.53]` pour Doha). Il sert à placer l'info sur la carte du monde.
+- **monde** : les infos les plus importantes et marquantes du monde entier.
 - **france** : politique, société, économie française.
 - **eco** (Éco, business & marchés) : macroéconomie, marchés, et **business** (rachats, fusions-acquisitions, résultats d'entreprises, levées de fonds, nominations de patrons, faillites).
 - **tech** (Tech, IA & crypto) : couverture forte de l'IA, des grandes entreprises tech, des cryptos et de la régulation.
