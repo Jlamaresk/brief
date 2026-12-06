@@ -60,42 +60,366 @@
   {
    "l": "CAC 40",
    "v": "8 347,40",
-   "c": "-0,22 %"
+   "c": "-0,22 %",
+   "h": [
+    [
+     "13 nov.",
+     8368.91
+    ],
+    [
+     "20 nov.",
+     7927.75
+    ],
+    [
+     "1er déc.",
+     8217.69
+    ],
+    [
+     "3 déc.",
+     8365.59
+    ],
+    [
+     "4 déc.",
+     8347.4
+    ]
+   ],
+   "hn": "Clôtures relevées dans la presse financière.",
+   "pk": "Paris a fini la semaine en hausse d'environ 2,9 %, malgré un petit recul vendredi.",
+   "quoi": "Le CAC 40 (Cotation assistée en continu) est le principal indice de la Bourse de Paris : il suit la valeur des 40 plus grandes entreprises françaises cotées (LVMH, TotalEnergies, Airbus…). Quand il monte, ces entreprises valent globalement plus cher en Bourse.",
+   "why": "Le CAC 40 a cédé 0,2 % vendredi, à 8 347,40 points, freiné par les inquiétudes autour de l'IA (intelligence artificielle) et du géant des puces Nvidia, et par un rapport sur l'emploi américain décevant. Sur la semaine, il reste nettement dans le vert, pour la deuxième semaine de hausse d'affilée. Le gros de la hausse est venu mercredi, avec un bond de 1,7 %.",
+   "src": [
+    {
+     "n": "Idéal Investisseur (1/12)",
+     "u": "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-commence-decembre-en-force-a-8-217-points-porte-par-la-vague-ia-et-les-puces-34135.html"
+    },
+    {
+     "n": "BFM Bourse (3/12)",
+     "u": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-la-defense-a-grimpe-a-la-bourse-de-paris-le-cac-40-gagne-encore-un-peu-de-terrain-1174946.html"
+    },
+    {
+     "n": "ABC Bourse",
+     "u": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-cloture-en-baisse-vendredi-mais-gagne-2-9-sur-la-sem_707178"
+    }
+   ]
   },
   {
    "l": "S&P 500",
    "v": "7 297,07",
-   "c": "-1,47 %"
+   "c": "-1,47 %",
+   "h": [
+    [
+     "13 nov.",
+     7561.67
+    ],
+    [
+     "27 nov.",
+     7297.49
+    ],
+    [
+     "2 déc.",
+     7401.26
+    ],
+    [
+     "4 déc.",
+     7297.07
+    ]
+   ],
+   "hn": "Clôtures relevées dans la presse financière.",
+   "pk": "Wall Street a effacé tous ses gains de la semaine en une seule séance vendredi.",
+   "quoi": "Le S&P 500 (Standard & Poor's 500) regroupe les 500 plus grandes entreprises cotées aux États-Unis. C'est l'indice de référence de l'économie américaine, et la base de nombreux placements d'épargne dans le monde.",
+   "why": "Vendredi, la forte baisse des valeurs liées à l'IA a fait chuter l'indice de 1,5 %, ramenant la semaine à l'équilibre. Les investisseurs doutent de la rentabilité des énormes dépenses en IA.",
+   "src": [
+    {
+     "n": "AP via La Nación",
+     "u": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
+    },
+    {
+     "n": "AP via La Nación (2/12)",
+     "u": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-1222026-nid02122026/"
+    },
+    {
+     "n": "ITV (27/11)",
+     "u": "https://www.itv.com/news/2026-11-27/stocks-jump-to-close-out-an-erratic-week-that-was-also-wall-streets-best-in-more-than-a-year"
+    }
+   ]
   },
   {
    "l": "Nasdaq",
    "v": "24 186,78",
-   "c": "-2,37 %"
+   "c": "-2,37 %",
+   "h": [
+    [
+     "13 nov.",
+     25136.27
+    ],
+    [
+     "27 nov.",
+     24129.5
+    ],
+    [
+     "2 déc.",
+     24689.01
+    ],
+    [
+     "4 déc.",
+     24186.78
+    ]
+   ],
+   "hn": "Clôtures relevées dans la presse financière.",
+   "pk": "L'indice de la tech a plongé de 2,4 % vendredi, plombé par l'IA.",
+   "quoi": "Le Nasdaq Composite rassemble les actions cotées sur le Nasdaq, la Bourse américaine des valeurs technologiques : Apple, Microsoft, Nvidia, Amazon, Alphabet… C'est le thermomètre de la tech.",
+   "why": "Le retard de Nvidia dans la publication de ses comptes et les craintes d'une bulle de l'IA ont fait fuir les investisseurs des valeurs technologiques.",
+   "src": [
+    {
+     "n": "AP via La Nación",
+     "u": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
+    },
+    {
+     "n": "AP via La Nación (2/12)",
+     "u": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-1222026-nid02122026/"
+    }
+   ]
   },
   {
    "l": "Dow Jones",
    "v": "50 760,79",
-   "c": "-0,77 %"
+   "c": "-0,77 %",
+   "h": [
+    [
+     "13 nov.",
+     52347.55
+    ],
+    [
+     "20 nov.",
+     48147.33
+    ],
+    [
+     "27 nov.",
+     50774.94
+    ],
+    [
+     "2 déc.",
+     51257.32
+    ],
+    [
+     "4 déc.",
+     50760.79
+    ]
+   ],
+   "hn": "Clôtures relevées dans la presse financière.",
+   "pk": "L'indice des grandes valeurs américaines a reculé de 0,8 % vendredi.",
+   "quoi": "Le Dow Jones regroupe 30 très grandes entreprises américaines (Boeing, Coca-Cola, JPMorgan…). C'est le plus ancien indice boursier américain, moins exposé à la tech que le Nasdaq.",
+   "why": "Il a moins souffert que le Nasdaq, car il compte moins de valeurs liées à l'IA, mais il termine lui aussi la semaine sans gain.",
+   "src": [
+    {
+     "n": "AP via La Nación",
+     "u": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
+    }
+   ]
   },
   {
    "l": "Brent",
    "v": "91,63 $",
-   "c": "-1,41 %"
+   "c": "-1,41 %",
+   "h": [
+    [
+     "3 nov.",
+     103.6
+    ],
+    [
+     "9 nov.",
+     92.57
+    ],
+    [
+     "13 nov.",
+     95.84
+    ],
+    [
+     "27 nov.",
+     95.44
+    ],
+    [
+     "2 déc.",
+     95.33
+    ],
+    [
+     "3 déc.",
+     92.94
+    ],
+    [
+     "4 déc.",
+     91.63
+    ]
+   ],
+   "hn": "Clôtures, en dollars par baril.",
+   "src": [
+    {
+     "n": "Nation Thailand / Reuters",
+     "u": "https://www.nationthailand.com/news/world/40074244"
+    },
+    {
+     "n": "Newsquawk",
+     "u": "https://www.newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-263-lower-at-usd-8436bbl-brent-g7-settles-usd-239-lower-at-usd-9294bbl"
+    }
+   ],
+   "pk": "Le pétrole reste cher à cause de la quasi-fermeture du détroit d'Ormuz.",
+   "quoi": "Le Brent est le pétrole de référence en Europe, extrait en mer du Nord ; son prix est donné pour un baril (159 litres). Il influence directement les prix de l'essence, du fioul et du transport.",
+   "why": "Depuis les frappes contre l'Iran fin février, le détroit d'Ormuz, par où passait environ un cinquième du pétrole mondial, est presque fermé. Pourtant, le Brent a reculé cette semaine : la production record de pétrole aux États-Unis et la hausse des stocks américains ont pesé plus lourd que les attaques de pétroliers dans le Golfe."
   },
   {
    "l": "Or (once)",
    "v": "3 793 $",
-   "c": "+1,63 %"
+   "c": "+1,63 %",
+   "h": [
+    [
+     "11 nov.",
+     3987.7
+    ],
+    [
+     "13 nov.",
+     3884.69
+    ],
+    [
+     "17 nov.",
+     3849.21
+    ],
+    [
+     "20 nov.",
+     3538.19
+    ],
+    [
+     "23 nov.",
+     3634.8
+    ],
+    [
+     "26 nov.",
+     3567.5
+    ],
+    [
+     "30 nov.",
+     3626.75
+    ],
+    [
+     "1er déc.",
+     3606.15
+    ],
+    [
+     "3 déc.",
+     3765.05
+    ],
+    [
+     "4 déc.",
+     3793
+    ]
+   ],
+   "hn": "Cours au comptant, en dollars par once.",
+   "src": [
+    {
+     "n": "MetalCharts",
+     "u": "https://metalcharts.org/market-report/2026-12-01"
+    },
+    {
+     "n": "Bernama (fixing du 3/12)",
+     "u": "https://bernama.com/en/news.php?id=2643870"
+    }
+   ],
+   "pk": "L'or, valeur refuge, profite des inquiétudes sur la tech et l'économie américaine.",
+   "quoi": "L'or est coté en dollars par once (environ 31 grammes). C'est une valeur refuge : les investisseurs l'achètent quand ils ont peur, car il ne dépend d'aucune entreprise ni d'aucun État.",
+   "why": "Le recul de l'emploi américain en novembre et la chute des valeurs liées à l'IA ont poussé les investisseurs vers l'or."
   },
   {
    "l": "Bitcoin",
    "v": "43 996 $",
-   "c": "-1,99 %"
+   "c": "-1,99 %",
+   "h": [
+    [
+     "4 nov.",
+     81196
+    ],
+    [
+     "14 nov.",
+     66785
+    ],
+    [
+     "21 nov.",
+     55130
+    ],
+    [
+     "30 nov.",
+     59293
+    ],
+    [
+     "2 déc.",
+     59586
+    ],
+    [
+     "3 déc.",
+     52543
+    ],
+    [
+     "5 déc.",
+     48248
+    ],
+    [
+     "6 déc.",
+     43996
+    ]
+   ],
+   "hn": "Cours relevés à différentes heures ; 4 nov. = plus haut du mois, 21 nov. = plus bas.",
+   "pk": "Le bitcoin a perdu près d'un tiers de sa valeur en une semaine.",
+   "quoi": "Le bitcoin est la première cryptomonnaie : une monnaie numérique sans banque centrale, échangée 24 h/24, 7 j/7. Son prix varie beaucoup plus que celui des actions.",
+   "why": "Après des retraits records des fonds cotés en bitcoin en novembre (6,2 Md$, milliards de dollars), la chute s'est accélérée avec la peur d'une IA capable de casser le chiffrement qui protège les cryptos. Il est tombé vers 41 000 $ samedi avant de rebondir.",
+   "src": [
+    {
+     "n": "CoinStats / BitcoinWorld",
+     "u": "https://coinstats.app/news/4f2ea209abfae4c45e0951577bd201959a6fbce6a596dc7d7e174e2eabebb500_Bitcoin-falls-27-to-59586-as-eightweek-losing-streak-bites/"
+    },
+    {
+     "n": "EconoTimes",
+     "u": "https://econotimes.com/Bitcoin-Gains-2-74-in-December-as-2026-YTD-Loss-Reaches-32-1782183"
+    },
+    {
+     "n": "Altcoin Buzz",
+     "u": "https://www.altcoinbuzz.io/bitcoin-falls-to-52-500-with-50-855-floor-3-below"
+    }
+   ]
   },
   {
    "l": "Ether",
    "v": "1 397 $",
-   "c": "-0,98 %"
+   "c": "-0,98 %",
+   "h": [
+    [
+     "1er nov.",
+     2252
+    ],
+    [
+     "30 nov.",
+     1664
+    ],
+    [
+     "2 déc.",
+     1666
+    ],
+    [
+     "5 déc.",
+     1520
+    ],
+    [
+     "6 déc.",
+     1397
+    ]
+   ],
+   "hn": "Cours relevés à différentes heures.",
+   "src": [
+    {
+     "n": "TradingNews",
+     "u": "https://www.tradingnews.com/news/ether-holds-1666-as-etf-bleed-shrinks-to-500k-1880-usd-upside-target-back-on-the-board"
+    }
+   ],
+   "pk": "La deuxième cryptomonnaie suit le bitcoin dans sa chute.",
+   "quoi": "L'ether est la cryptomonnaie du réseau Ethereum, une plateforme qui fait tourner des applications et des contrats automatiques. C'est la deuxième crypto au monde par sa valeur totale.",
+   "why": "Les cryptos évoluent largement ensemble : quand le bitcoin chute, les investisseurs vendent aussi l'ether."
   }
  ],
  "figsNote": "Clôtures du vendredi 4 décembre, pas de séance le week-end (cryptos sur 24 h, dimanche matin).",
@@ -2111,5 +2435,97 @@
    "t": "Le Crunch Creator 2 est lancé : influenceurs français contre sud-africains le 22 mai 2027.",
    "ref": "Crunch"
   }
- ]
+ ],
+ "semaine": {
+  "period": "Semaine du 30 novembre au 6 décembre",
+  "title": "La semaine en 5 minutes",
+  "intro": "Krach des cryptos, doutes sur l'IA, Ormuz toujours bloqué et une visite historique de Kim Jong Un en Chine : ce qu'il faut retenir.",
+  "items": [
+   {
+    "t": "Les cryptos s'effondrent",
+    "txt": "Le bitcoin est passé d'environ 61 000 $ lundi à près de 41 000 $ au plus bas samedi, après un record de retraits des fonds en bitcoin en novembre et des craintes sur le chiffrement face à l'IA. OpenAI et Anthropic ont tenté de rassurer.",
+    "impact": "Les épargnants exposés aux cryptos ont perdu près d'un tiers en une semaine, et la confiance dans le secteur est ébranlée."
+   },
+   {
+    "t": "La bulle de l'IA inquiète",
+    "txt": "Nvidia n'a pas publié ses comptes à temps et a perdu environ 8 % vendredi ; le Nasdaq a chuté de 2,4 % le même jour, effaçant les gains de la semaine. L'OCDE (Organisation de coopération et de développement économiques) a mis en garde contre un krach lié à l'IA.",
+    "impact": "Les marchés doutent que les centaines de milliards investis dans l'IA rapportent assez, ce qui menace toute la tech."
+   },
+   {
+    "t": "Ormuz reste quasi fermé",
+    "txt": "Un F-16 américain s'est abîmé près du détroit, cinq pétroliers ont explosé selon les Gardiens de la révolution, mais l'Iran dit avoir ouvert un dialogue avec ses voisins du Golfe à Doha.",
+    "impact": "Le pétrole reste cher tant que ce passage clé n'est pas rouvert."
+   },
+   {
+    "t": "Ukraine : pas de paix en vue",
+    "txt": "Kiev a subi de lourdes frappes russes, une quarantaine de pays se sont unis à Paris contre la flotte fantôme qui transporte le pétrole russe, et la CIA ne voit pas de paix avant le printemps.",
+    "impact": "La guerre va passer l'hiver, et l'Europe durcit la pression économique sur Moscou."
+   },
+   {
+    "t": "Kim Jong Un en visite d'État en Chine",
+    "txt": "Accueilli par Xi Jinping le 1er décembre, le dirigeant nord-coréen a effectué sa première visite d'État en Chine, présentée comme historique, avec des accords qualifiés d'importants.",
+    "impact": "Pékin et Pyongyang affichent leur rapprochement face aux États-Unis et à leurs alliés en Asie."
+   },
+   {
+    "t": "France : vie chère et course à 2027",
+    "txt": "Huitième samedi de mobilisation contre la vie chère ; à droite, Bruno Retailleau se pose en candidat unique tandis que la percée de David Lisnard dans les sondages intrigue.",
+    "impact": "Le pouvoir d'achat s'impose comme le thème central de la présidentielle."
+   }
+  ],
+  "fils": [
+   {
+    "t": "Bulle IA & crypto :",
+    "txt": "de l'inquiétude à la panique, avec Nvidia, le bitcoin et les avertissements de l'OCDE la même semaine."
+   },
+   {
+    "t": "Iran & Ormuz :",
+    "txt": "premier signe de dialogue régional, mais aucune réouverture du détroit."
+   },
+   {
+    "t": "Ukraine :",
+    "txt": "escalade des frappes sur Kiev et front diplomatique figé jusqu'au printemps."
+   },
+   {
+    "t": "Présidentielle 2027 :",
+    "txt": "la droite cherche son candidat, la rue maintient la pression sur les prix."
+   }
+  ],
+  "marches": "Paris a gagné environ 2,9 % sur la semaine, sa deuxième semaine de hausse d'affilée, alors que Wall Street a tout effacé vendredi avec la chute des valeurs de l'IA. Les chiffres de l'emploi américain ont surpris avec des destructions d'emplois en novembre. Le bitcoin a perdu près d'un tiers de sa valeur ; l'or a joué son rôle de valeur refuge.",
+  "next": [
+   {
+    "d": "Mer. 9 déc., 20h :",
+    "t": "dernière décision de l'année de la Fed (Réserve fédérale américaine) ; les marchés attendent une hausse d'un quart de point de son taux directeur."
+   },
+   {
+    "d": "Jeu. 10 déc., 14h30 :",
+    "t": "inflation américaine de novembre, qui dira si la Fed peut faire une pause en 2027."
+   },
+   {
+    "d": "Nuit du 8 au 9 déc. :",
+    "t": "demi-finales de la NBA Cup, avec les Spurs de Victor Wembanyama."
+   }
+  ],
+  "src": [
+   {
+    "n": "Option Finance",
+    "u": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-04-le-cac-40-stoppe-sa-serie-lia-questionne-encore.html"
+   },
+   {
+    "n": "ABC Bourse",
+    "u": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-cloture-en-baisse-vendredi-mais-gagne-2-9-sur-la-sem_707178"
+   },
+   {
+    "n": "AP via La Nación",
+    "u": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
+   },
+   {
+    "n": "EconoTimes",
+    "u": "https://econotimes.com/Bitcoin-Gains-2-74-in-December-as-2026-YTD-Loss-Reaches-32-1782183"
+   },
+   {
+    "n": "Al Jazeera",
+    "u": "https://www.aljazeera.com/"
+   }
+  ]
+ }
 }

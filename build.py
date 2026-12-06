@@ -24,12 +24,34 @@ m=re.search(r'<script id="brief-archive" type="application/json">(.*?)</script>'
 if m:
     try: arch=json.loads(m.group(1))
     except Exception: arch={}
+old={}
 m=re.search(r'<script id="brief-data" type="application/json">(.*?)</script>',cur,re.S)
 if m:
     try:
         old=json.loads(m.group(1))
         if old.get('date') and old['date']!=new['date']: arch={old['date']:old,**{k:v for k,v in arch.items() if k!=old['date']}}
     except Exception: pass
+# Historique des chiffres clés : un point par édition, sur environ un mois glissant
+MOIS=['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.']
+def lab(date):
+    m=re.search(r'(\d{1,2})(?:er)?\s+([a-zéû]+)',date.lower())
+    if not m: return date
+    full=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre']
+    k=full.index(m.group(2)) if m.group(2) in full else -1
+    return (('1er' if m.group(1)=='1' else m.group(1))+' '+MOIS[k]) if k>=0 else date
+def num(v):
+    try: return float(re.sub(r'[\s\u00a0\u202f$€%]','',str(v)).replace(',','.'))
+    except Exception: return None
+prev={}
+try:
+    for f in old.get('figs',[]): prev[f['l']]=f
+except Exception: pass
+for f in new.get('figs',[]):
+    if f.get('h'): continue
+    h=list(prev.get(f['l'],{}).get('h') or [])
+    v=num(f.get('v'))
+    if v is not None and (not h or abs(h[-1][1]-v)>1e-9): h.append([lab(new['date']),v])
+    f['h']=h[-25:]
 arch.pop(new['date'],None)
 arch=dict(list(arch.items())[:30])
 t=open(os.path.join(D,'template.html')).read()

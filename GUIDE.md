@@ -11,7 +11,15 @@ Le site est construit par `build.py` à partir de `template.html` et d'un fichie
 ## Structure de l'édition
 - `date` : par exemple « Lundi 7 décembre 2026 ». `period` : par exemple « Actu du dimanche 6 décembre ».
 - `lead` : la plus grosse info du jour (kicker, title, text, ctx, impact, why, src, et éventuellement strat).
-- `figs` : 8 chiffres clés (CAC 40, S&P 500, Nasdaq, Dow Jones, Brent, euro/dollar, bitcoin, or…), chacun au format `{"l","v","c"}` où c est la variation en % avec un signe. `figsNote` précise l'heure de clôture des cours.
+- `figs` : 8 chiffres clés, toujours avec les mêmes libellés (`l`) : « CAC 40 », « S&P 500 », « Nasdaq », « Dow Jones », « Brent », « Or (once) », « Bitcoin », « Ether ». Chacun a le format `{"l","v","c","pk","quoi","why","src"}` :
+  - `v` : la valeur ; `c` : la variation en %, avec son signe ;
+  - `pk` : une phrase-clé sur ce qui s'est passé ;
+  - `quoi` : « C'est quoi ? », expliqué pour un débutant (ce texte peut rester le même d'un jour à l'autre) ;
+  - `why` : « Pourquoi ça a bougé », avec le contexte du jour ;
+  - `src` : les sources.
+  Ne mets PAS de champ `h` : `build.py` construit tout seul la courbe sur un mois à partir des éditions précédentes. Garde les mêmes libellés, sinon la courbe repart de zéro.
+- `figsNote` précise l'heure de clôture des cours.
+- `semaine` (**le dimanche uniquement**) : « La semaine en 5 minutes ». Format `{"period":"Semaine du … au …","title":"La semaine en 5 minutes","intro":"une phrase","items":[{"t":"titre","txt":"2-3 phrases","impact":"une phrase"}],"src":[…]}`. Mets 5 à 7 items : les infos qui ont vraiment compté dans la semaine, tous sujets confondus. Les autres jours, n'ajoute pas ce champ.
 - `essentiel` : **L'essentiel en 60 secondes**, 6 à 8 points d'une phrase. Ils couvrent les plus grosses infos de toutes les rubriques. `ref` vaut "lead" ou un morceau du titre de la fiche correspondante.
 - Rubriques avec fiches complètes : `monde` (6 à 8), `france` (4 à 6), `eco` (3 à 5), `tech` (4 à 6), `science` (2 à 4), `culture` (2 à 4).
 
