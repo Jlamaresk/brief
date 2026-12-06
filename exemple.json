@@ -61,29 +61,6 @@
    "l": "CAC 40",
    "v": "8 347,40",
    "c": "-0,22 %",
-   "h": [
-    [
-     "13 nov.",
-     8368.91
-    ],
-    [
-     "20 nov.",
-     7927.75
-    ],
-    [
-     "1er déc.",
-     8217.69
-    ],
-    [
-     "3 déc.",
-     8365.59
-    ],
-    [
-     "4 déc.",
-     8347.4
-    ]
-   ],
-   "hn": "Clôtures relevées dans la presse financière.",
    "pk": "Paris a fini la semaine en hausse d'environ 2,9 %, malgré un petit recul vendredi.",
    "quoi": "Le CAC 40 (Cotation assistée en continu) est le principal indice de la Bourse de Paris : il suit la valeur des 40 plus grandes entreprises françaises cotées (LVMH, TotalEnergies, Airbus…). Quand il monte, ces entreprises valent globalement plus cher en Bourse.",
    "why": "Le CAC 40 a cédé 0,2 % vendredi, à 8 347,40 points, freiné par les inquiétudes autour de l'IA (intelligence artificielle) et du géant des puces Nvidia, et par un rapport sur l'emploi américain décevant. Sur la semaine, il reste nettement dans le vert, pour la deuxième semaine de hausse d'affilée. Le gros de la hausse est venu mercredi, avec un bond de 1,7 %.",
@@ -106,25 +83,6 @@
    "l": "S&P 500",
    "v": "7 297,07",
    "c": "-1,47 %",
-   "h": [
-    [
-     "13 nov.",
-     7561.67
-    ],
-    [
-     "27 nov.",
-     7297.49
-    ],
-    [
-     "2 déc.",
-     7401.26
-    ],
-    [
-     "4 déc.",
-     7297.07
-    ]
-   ],
-   "hn": "Clôtures relevées dans la presse financière.",
    "pk": "Wall Street a effacé tous ses gains de la semaine en une seule séance vendredi.",
    "quoi": "Le S&P 500 (Standard & Poor's 500) regroupe les 500 plus grandes entreprises cotées aux États-Unis. C'est l'indice de référence de l'économie américaine, et la base de nombreux placements d'épargne dans le monde.",
    "why": "Vendredi, la forte baisse des valeurs liées à l'IA a fait chuter l'indice de 1,5 %, ramenant la semaine à l'équilibre. Les investisseurs doutent de la rentabilité des énormes dépenses en IA.",
@@ -147,25 +105,6 @@
    "l": "Nasdaq",
    "v": "24 186,78",
    "c": "-2,37 %",
-   "h": [
-    [
-     "13 nov.",
-     25136.27
-    ],
-    [
-     "27 nov.",
-     24129.5
-    ],
-    [
-     "2 déc.",
-     24689.01
-    ],
-    [
-     "4 déc.",
-     24186.78
-    ]
-   ],
-   "hn": "Clôtures relevées dans la presse financière.",
    "pk": "L'indice de la tech a plongé de 2,4 % vendredi, plombé par l'IA.",
    "quoi": "Le Nasdaq Composite rassemble les actions cotées sur le Nasdaq, la Bourse américaine des valeurs technologiques : Apple, Microsoft, Nvidia, Amazon, Alphabet… C'est le thermomètre de la tech.",
    "why": "Le retard de Nvidia dans la publication de ses comptes et les craintes d'une bulle de l'IA ont fait fuir les investisseurs des valeurs technologiques.",
@@ -184,29 +123,6 @@
    "l": "Dow Jones",
    "v": "50 760,79",
    "c": "-0,77 %",
-   "h": [
-    [
-     "13 nov.",
-     52347.55
-    ],
-    [
-     "20 nov.",
-     48147.33
-    ],
-    [
-     "27 nov.",
-     50774.94
-    ],
-    [
-     "2 déc.",
-     51257.32
-    ],
-    [
-     "4 déc.",
-     50760.79
-    ]
-   ],
-   "hn": "Clôtures relevées dans la presse financière.",
    "pk": "L'indice des grandes valeurs américaines a reculé de 0,8 % vendredi.",
    "quoi": "Le Dow Jones regroupe 30 très grandes entreprises américaines (Boeing, Coca-Cola, JPMorgan…). C'est le plus ancien indice boursier américain, moins exposé à la tech que le Nasdaq.",
    "why": "Il a moins souffert que le Nasdaq, car il compte moins de valeurs liées à l'IA, mais il termine lui aussi la semaine sans gain.",
@@ -221,37 +137,6 @@
    "l": "Brent",
    "v": "91,63 $",
    "c": "-1,41 %",
-   "h": [
-    [
-     "3 nov.",
-     103.6
-    ],
-    [
-     "9 nov.",
-     92.57
-    ],
-    [
-     "13 nov.",
-     95.84
-    ],
-    [
-     "27 nov.",
-     95.44
-    ],
-    [
-     "2 déc.",
-     95.33
-    ],
-    [
-     "3 déc.",
-     92.94
-    ],
-    [
-     "4 déc.",
-     91.63
-    ]
-   ],
-   "hn": "Clôtures, en dollars par baril.",
    "src": [
     {
      "n": "Nation Thailand / Reuters",
@@ -270,49 +155,6 @@
    "l": "Or (once)",
    "v": "3 793 $",
    "c": "+1,63 %",
-   "h": [
-    [
-     "11 nov.",
-     3987.7
-    ],
-    [
-     "13 nov.",
-     3884.69
-    ],
-    [
-     "17 nov.",
-     3849.21
-    ],
-    [
-     "20 nov.",
-     3538.19
-    ],
-    [
-     "23 nov.",
-     3634.8
-    ],
-    [
-     "26 nov.",
-     3567.5
-    ],
-    [
-     "30 nov.",
-     3626.75
-    ],
-    [
-     "1er déc.",
-     3606.15
-    ],
-    [
-     "3 déc.",
-     3765.05
-    ],
-    [
-     "4 déc.",
-     3793
-    ]
-   ],
-   "hn": "Cours au comptant, en dollars par once.",
    "src": [
     {
      "n": "MetalCharts",
@@ -331,41 +173,6 @@
    "l": "Bitcoin",
    "v": "43 996 $",
    "c": "-1,99 %",
-   "h": [
-    [
-     "4 nov.",
-     81196
-    ],
-    [
-     "14 nov.",
-     66785
-    ],
-    [
-     "21 nov.",
-     55130
-    ],
-    [
-     "30 nov.",
-     59293
-    ],
-    [
-     "2 déc.",
-     59586
-    ],
-    [
-     "3 déc.",
-     52543
-    ],
-    [
-     "5 déc.",
-     48248
-    ],
-    [
-     "6 déc.",
-     43996
-    ]
-   ],
-   "hn": "Cours relevés à différentes heures ; 4 nov. = plus haut du mois, 21 nov. = plus bas.",
    "pk": "Le bitcoin a perdu près d'un tiers de sa valeur en une semaine.",
    "quoi": "Le bitcoin est la première cryptomonnaie : une monnaie numérique sans banque centrale, échangée 24 h/24, 7 j/7. Son prix varie beaucoup plus que celui des actions.",
    "why": "Après des retraits records des fonds cotés en bitcoin en novembre (6,2 Md$, milliards de dollars), la chute s'est accélérée avec la peur d'une IA capable de casser le chiffrement qui protège les cryptos. Il est tombé vers 41 000 $ samedi avant de rebondir.",
@@ -388,29 +195,6 @@
    "l": "Ether",
    "v": "1 397 $",
    "c": "-0,98 %",
-   "h": [
-    [
-     "1er nov.",
-     2252
-    ],
-    [
-     "30 nov.",
-     1664
-    ],
-    [
-     "2 déc.",
-     1666
-    ],
-    [
-     "5 déc.",
-     1520
-    ],
-    [
-     "6 déc.",
-     1397
-    ]
-   ],
-   "hn": "Cours relevés à différentes heures.",
    "src": [
     {
      "n": "TradingNews",

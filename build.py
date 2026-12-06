@@ -38,7 +38,11 @@ def lab(date):
     if not m: return date
     full=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre']
     k=full.index(m.group(2)) if m.group(2) in full else -1
-    return (('1er' if m.group(1)=='1' else m.group(1))+' '+MOIS[k]) if k>=0 else date
+    if k<0: return date
+    import datetime
+    y=re.search(r'(\d{4})',date); y=int(y.group(1)) if y else 2026
+    dt=datetime.date(y,k+1,int(m.group(1)))-datetime.timedelta(days=1)  # cours de la veille
+    return ('1er' if dt.day==1 else str(dt.day))+' '+MOIS[dt.month-1]
 def num(v):
     try: return float(re.sub(r'[\s\u00a0\u202f$€%]','',str(v)).replace(',','.'))
     except Exception: return None
@@ -47,11 +51,12 @@ try:
     for f in old.get('figs',[]): prev[f['l']]=f
 except Exception: pass
 for f in new.get('figs',[]):
-    if f.get('h'): continue
+    f.pop('hn',None); f.pop('h',None)
     h=list(prev.get(f['l'],{}).get('h') or [])
     v=num(f.get('v'))
     if v is not None and (not h or abs(h[-1][1]-v)>1e-9): h.append([lab(new['date']),v])
     f['h']=h[-25:]
+if not str(new.get('date','')).lower().startswith('dimanche'): new.pop('semaine',None)
 arch.pop(new['date'],None)
 arch=dict(list(arch.items())[:30])
 t=open(os.path.join(D,'template.html')).read()
