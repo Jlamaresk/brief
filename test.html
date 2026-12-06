@@ -243,10 +243,9 @@ footer{border-top:6px solid var(--rule);margin-top:28px;padding:20px 0 40px;colo
 .lead svg.globe{position:absolute;z-index:0;right:-70px;top:-60px;width:360px;height:360px;opacity:.9}
 .figs{border-radius:14px}
 
-.figs h2 i{font:400 13px system-ui;color:var(--mut);margin-left:6px}
-.fig-row{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:flex;align-items:baseline;gap:8px}
-.fig-row:hover,.fig-row:focus-visible{background:light-dark(#f4f4f4,#1c1c1c);outline:none}
-.fig-row>span:first-child{flex:1}
+button.fig-row{width:100%;box-sizing:border-box;background:none;border:0;border-bottom:1px solid var(--hair);border-radius:0;font:inherit;color:inherit;text-align:left;cursor:pointer;margin:0}
+button.fig-row:hover{background:light-dark(#f6f6f6,#1a1a1a)}
+button.fig-row:focus-visible{outline:2px solid var(--red);outline-offset:-2px}
 .fv{font-size:.6em;font-weight:600;white-space:nowrap;margin-left:6px}
 .card.read:not(.lead){opacity:.55}.card.read:not(.lead):hover{opacity:.9}.agi.read{opacity:.55}
 .card{position:relative}
@@ -311,7 +310,7 @@ const render=()=>{
  document.getElementById('top').innerHTML=showTop?card(lead,0)+figs():'';document.getElementById('top').style.display=showTop?'':'none';
  document.getElementById('groups').innerHTML=CATS.filter(([k])=>filt==='all'||filt===k).map(([k,n])=>{const items=all.map((x,i)=>[x,i]).filter(([x])=>x.cat===k&&!x.lead);if(k==='agenda'&&items.length&&items[0][0].when){const days=[];for(const [x,i] of items){let d=days.find(z=>z.w===x.when);if(!d){d={w:x.when,l:[]};days.push(d)}d.l.push([x,i])}return '<section class="grp"><h2>Les 3 prochains jours <i>'+items.length+' rendez-vous · heures françaises</i></h2><div class="agw">'+days.map(d=>'<div class="agd"><h3>'+esc(d.w)+'</h3>'+d.l.map(([x,i])=>'<button class="agi c-'+x.cat+(READ[key(x)]?' read':'')+'" data-i="'+i+'"><span class="agt">'+esc(x.time||'')+'</span><span class="agb"><span class="tag">'+esc(x.tag)+'</span><b>'+esc(x.title)+'</b><span class="agwch">À regarder : '+esc(x.watch||'')+'</span></span></button>').join('')+'</div>').join('')+'</div></section>'}return items.length?'<section class="grp"><h2>'+esc(n)+' <i>'+items.length+' infos</i></h2><div class="grid">'+items.map(([x,i])=>card(x,i)).join('')+'</div></section>':''}).join('');
  const r=document.getElementById('read');if(r){const w=all.reduce((s,x)=>s+String(x.title+' '+x.text).split(/\s+/).length,0);r.textContent='Tout lire : environ '+Math.max(1,Math.round(w/220))+' min'}};
-const figs=()=>'<aside class="figs"><h2>Chiffres clés <i>touche un chiffre</i></h2>'+(D.figs||[]).map((f,fi)=>{const c=String(f.c||'').trim();const cl=/^[-−]/.test(c)?'dn':'up';return '<button class="fig-row" data-fig="'+fi+'"><span>'+esc(f.l)+'</span><b>'+esc(f.v)+'</b><span class="ch '+cl+'">'+esc(c)+'</span></button>'}).join('')+(D.figsNote?'<p class="small">'+esc(D.figsNote)+'</p>':'')+'<p class="small" id="read"></p></aside>';
+const figs=()=>'<aside class="figs"><h2>Chiffres clés</h2>'+(D.figs||[]).map((f,fi)=>{const c=String(f.c||'').trim();const cl=/^[-−]/.test(c)?'dn':'up';return '<button class="fig-row" data-fig="'+fi+'"><span>'+esc(f.l)+'</span><b>'+esc(f.v)+'</b><span class="ch '+cl+'">'+esc(c)+'</span></button>'}).join('')+(D.figsNote?'<p class="small">'+esc(D.figsNote)+' Touche un chiffre pour sa courbe sur un mois.</p>':'')+'<p class="small" id="read"></p></aside>';
 const sel=document.getElementById('edsel');
 sel.innerHTML=EDS.map(([d],i)=>'<option value="'+i+'">'+esc(d)+(i===0?' (du jour)':'')+'</option>').join('');
 sel.addEventListener('change',()=>{load(EDS[+sel.value][1]);window.scrollTo({top:0})});
