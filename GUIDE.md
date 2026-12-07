@@ -21,7 +21,7 @@ Le site est construit par `build.py` à partir de `template.html` et d'un fichie
 - `figsNote` précise l'heure de clôture des cours.
 - `semaine` (**le dimanche uniquement**) : « La semaine en 5 minutes ». Format `{"period":"Semaine du … au …","title":"La semaine en 5 minutes","intro":"une phrase","items":[{"t":"titre","txt":"2-3 phrases","impact":"une phrase"}],"src":[…]}`. Mets 5 à 7 items : les infos qui ont vraiment compté dans la semaine, tous sujets confondus. Les autres jours, n'ajoute pas ce champ.
 - `essentiel` : **L'essentiel en 60 secondes**, 6 à 8 points d'une phrase. Ils couvrent les plus grosses infos de toutes les rubriques. `ref` vaut "lead" ou un morceau du titre de la fiche correspondante.
-- Rubriques avec fiches complètes : `monde` (6 à 8), `france` (4 à 6), `eco` (3 à 5), `tech` (4 à 6), `science` (2 à 4), `culture` (2 à 4).
+- Rubriques avec fiches complètes : `monde` (6 à 8), `france` (4 à 6), `eco` (3 à 5), `tech` (5 à 6, dont l'Outil IA du jour), `science` (2 à 4), `culture` (2 à 4).
 
 ### Fiche standard
 Le rendu affiche les champs dans cet ordre :
@@ -37,7 +37,8 @@ Le rendu affiche les champs dans cet ordre :
 - **monde** : les infos les plus importantes et marquantes du monde entier.
 - **france** : politique, société, économie française.
 - **eco** (Éco, business & marchés) : macroéconomie, marchés, et **business** (rachats, fusions-acquisitions, résultats d'entreprises, levées de fonds, nominations de patrons, faillites).
-- **tech** (Tech, IA & crypto) : couverture forte de l'IA, des grandes entreprises tech, des cryptos et de la régulation.
+- **tech** (Tech, IA & crypto) : rubrique prioritaire pour le lecteur. **5 à 6 fiches** chaque jour, avec ce mélange : 2 fiches IA (modèles, entreprises, régulation), 1 fiche crypto (marché, ETF, régulation, grands acteurs), 1 fiche tech / Big Tech, 1 fiche startup ou levée de fonds, plus **la fiche « Outil IA du jour »**.
+- **Outil IA du jour** (obligatoire, dernière fiche de `tech`) : `tag` = « 🛠️ Outil IA du jour ». Un outil ou une fonction d'IA réel, sorti ou mis à jour récemment, utilisable par un particulier ou un étudiant. `text` = ce que c'est et ce qu'il y a de nouveau ; `ctx` = les notions expliquées pour un débutant ; `impact` commence par « À quoi ça te sert : » avec un exemple concret ; `why` commence par « Comment l'essayer : » (où, gratuit ou payant, prix si connu) puis les limites. Source obligatoire (annonce officielle ou média tech). Jamais d'outil inventé ni de fonction non vérifiée ; ne pas reprendre un outil déjà présenté dans les 30 dernières éditions.
 - **science** (Science & santé) : découvertes, espace, médecine, santé publique. **Pas de climat.**
 - **culture** (Culture & médias) : cinéma, séries, musique, streaming, médias, expos, ET **influenceurs / créateurs de contenu** (grands événements comme le Crunch Creator, le GP Explorer ou des galas de boxe, grosses annonces, polémiques majeures, collaborations marquantes).
 
