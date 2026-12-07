@@ -76,6 +76,21 @@ body:not(.f-all) .cdots,body:not(.f-all) .cswipe{display:none}
 .wmapm .mdet{margin-top:8px}.wmapm .mdet summary{font-size:14px;font-weight:700;padding:8px 0;cursor:pointer;color:var(--ink)}
 body.f-all #groups .grp>h2{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px}body.f-all #groups .grp>h2 .cswipe{margin-left:auto}
 }
+@media (max-width:700px){
+#groups .agw{display:block}
+#groups .agd{border-top:0;padding:0;margin:0 0 16px;position:relative}
+#groups .agd h3{display:inline-block;font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;background:var(--ink);color:var(--bg);border-radius:20px;padding:5px 12px;margin:0 0 8px}
+#groups .agi{height:auto;min-height:0;grid-template-columns:58px minmax(0,1fr);gap:12px;padding:11px 12px 11px 10px;margin:0 0 8px;border-radius:10px;border-left:4px solid var(--red);align-items:start}
+#groups .agi.c-sport{border-left-color:light-dark(#6b2fb3,#c49bff)}#groups .agi.c-eco{border-left-color:light-dark(#0a7a3d,#4cd68a)}#groups .agi.c-tech{border-left-color:light-dark(#8a4b00,#ffb15c)}#groups .agi.c-france{border-left-color:var(--blue)}#groups .agi.c-culture{border-left-color:light-dark(#a3135f,#ff8cc6)}
+#groups .agt{font-size:15px;font-weight:800;color:var(--ink);line-height:1.2;padding-top:1px}
+#groups .agb b{font-size:15.5px;-webkit-line-clamp:3}
+#groups .agwch{font-size:13px;-webkit-line-clamp:2}
+.cdots i{cursor:pointer;padding:0;border:0}
+.cdots i::before{content:"";position:absolute;inset:-12px -3px}.cdots i{position:relative}
+.cend{flex:0 0 auto!important;width:92px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;border:0;border-radius:14px;background:var(--tint,#f2f2f2);color:var(--ink);font:700 13px Archivo,system-ui,sans-serif;text-align:center;scroll-snap-align:end!important;cursor:pointer}
+.cend b{font-size:26px;line-height:1}
+body:not(.f-all) .cend{display:none}
+}
 
 </style>
 </head>
@@ -555,6 +570,8 @@ new MutationObserver(syncF).observe(document.getElementById('chips'),{subtree:tr
 const setup=()=>{document.querySelectorAll('#groups .grp>.grid').forEach(g=>{if(g.dataset.car)return;g.dataset.car=1;const n=g.children.length;if(n<2)return;
  const d=document.createElement('div');d.className='cdots';d.innerHTML='<i></i>'.repeat(n);g.after(d);
  const h=g.parentNode.querySelector('h2');if(h&&!h.querySelector('.cswipe')){const s=document.createElement('span');s.className='cswipe';s.textContent='Glisse →';h.appendChild(s)}
+ [...d.children].forEach((x,k)=>x.addEventListener('click',()=>g.scrollTo({left:g.children[k].offsetLeft-16,behavior:'smooth'})));
+ const e=document.createElement('button');e.className='cend';e.innerHTML='<b>↩</b>Revenir à la 1re';e.setAttribute('aria-label','Revenir à la première fiche');e.onclick=ev=>{ev.stopPropagation();g.scrollTo({left:0,behavior:'smooth'})};g.appendChild(e);
  const upd=()=>{const w=g.children[0].getBoundingClientRect().width+12;const k=Math.min(n-1,Math.round(g.scrollLeft/w));[...d.children].forEach((x,i)=>x.classList.toggle('on',i===k))};
  g.addEventListener('scroll',upd,{passive:true});upd()})};
 new MutationObserver(setup).observe(document.getElementById('groups'),{childList:true,subtree:true});setup();
