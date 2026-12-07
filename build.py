@@ -39,7 +39,7 @@ titles=[t.strip().lower() for t in allt]
 d=[t for t in set(titles) if titles.count(t)>1]
 if d: errs.append('titres en double : '+' | '.join(d))
 if len(new['monde'])<5: errs.append('monde : moins de 5 infos, vérifie qu\'aucun événement majeur ne manque')
-if len(new['tech'])<5: errs.append("tech : il faut au moins 5 fiches (2 IA, 1 crypto, 1 tech, 1 startup + l'Outil IA du jour)")
+if len(new['tech'])<6: errs.append("tech : il faut au moins 6 fiches (2 IA, 1 crypto, 1 tech, 1 startup, 1 libre + l'Outil IA du jour)")
 if not any('outil ia du jour' in str(x.get('tag','')).lower() for x in new['tech']): errs.append("tech : la fiche « 🛠️ Outil IA du jour » manque")
 for x in new['monde']:
     gg=x.get('geo')
