@@ -95,6 +95,20 @@ body.f-all #groups .grp>h2{display:flex;flex-wrap:wrap;align-items:baseline;gap:
 body:not(.f-all) .cend{display:none}
 }
 
+.wmap{border:1px solid var(--hair);border-radius:14px;padding:12px 18px 14px;margin:0 0 16px;background:light-dark(#fbf6f6,#161011)}
+.wmap svg{width:100%;height:auto;display:block;aspect-ratio:2.717;max-height:56vh}
+.wmap .land{fill:light-dark(#e3dcdc,#2e2627);stroke:light-dark(#fbf6f6,#161011);stroke-width:.6}
+.mpt{cursor:pointer}.mpt circle{fill:#d4001f}.mpt .halo{fill:#d4001f;opacity:.16}.mpt line{stroke:#d4001f;stroke-width:1.3}
+.mpt .pin{stroke:light-dark(#fff,#161011);stroke-width:1.6}.mpt:hover .pin,.mpt:focus .pin,.mpt.hl .pin{fill:#8f0015}
+.mpt text{font:700 13px Archivo,system-ui,sans-serif;fill:#fff;pointer-events:none}
+.wmap-l{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:4px 24px;border-top:1px solid var(--hair);margin-top:10px;padding-top:10px}
+.mreg{font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:0 0 6px}
+.wmap .wmap-l .mleg{margin:0;padding:0;list-style:none;font-size:13.5px;columns:auto}
+.mleg li{margin:0 0 6px}
+.mlg{all:unset;cursor:pointer;color:var(--ink);font-weight:400;line-height:1.35;display:flex;gap:8px;align-items:flex-start}.mlg:hover,.mlg.hl{text-decoration:underline}.mlg b{color:#b3001b;font-weight:700}
+.mn{flex:none;width:20px;height:20px;border-radius:50%;background:#d4001f;color:#fff;font:700 11px/20px Archivo,system-ui,sans-serif;text-align:center;margin-top:1px}
+@media (max-width:700px){.wmap{display:none}}
+
 .edbox{border-top:6px solid var(--rule);margin-top:28px;padding:20px 0 4px}.edbox h2{font:800 20px Archivo,system-ui,sans-serif;margin:0 0 4px}.edbox p{color:var(--mut);font-size:14px;margin:0 0 12px}.edrow{display:flex;align-items:flex-start}.edbox #edsel{flex:1;max-width:420px;min-height:44px;font-size:15px}.edbox .edstar{height:44px;width:46px}footer{border-top:1px solid var(--hair);margin-top:12px}@media (max-width:700px){.mast .meta{text-align:left}.mast .meta #sub{margin:0;display:block}}
 .cend,.cdots,.cswipe,#totop,.swipehint{display:none}
 @media (max-width:700px){
@@ -154,6 +168,20 @@ body.f-all #groups .grp>h2{display:flex;flex-wrap:wrap;align-items:baseline;gap:
 .cend b{font-size:26px;line-height:1}
 body:not(.f-all) .cend{display:none}
 }
+
+.wmap{border:1px solid var(--hair);border-radius:14px;padding:12px 18px 14px;margin:0 0 16px;background:light-dark(#fbf6f6,#161011)}
+.wmap svg{width:100%;height:auto;display:block;aspect-ratio:2.717;max-height:56vh}
+.wmap .land{fill:light-dark(#e3dcdc,#2e2627);stroke:light-dark(#fbf6f6,#161011);stroke-width:.6}
+.mpt{cursor:pointer}.mpt circle{fill:#d4001f}.mpt .halo{fill:#d4001f;opacity:.16}.mpt line{stroke:#d4001f;stroke-width:1.3}
+.mpt .pin{stroke:light-dark(#fff,#161011);stroke-width:1.6}.mpt:hover .pin,.mpt:focus .pin,.mpt.hl .pin{fill:#8f0015}
+.mpt text{font:700 13px Archivo,system-ui,sans-serif;fill:#fff;pointer-events:none}
+.wmap-l{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:4px 24px;border-top:1px solid var(--hair);margin-top:10px;padding-top:10px}
+.mreg{font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:0 0 6px}
+.wmap .wmap-l .mleg{margin:0;padding:0;list-style:none;font-size:13.5px;columns:auto}
+.mleg li{margin:0 0 6px}
+.mlg{all:unset;cursor:pointer;color:var(--ink);font-weight:400;line-height:1.35;display:flex;gap:8px;align-items:flex-start}.mlg:hover,.mlg.hl{text-decoration:underline}.mlg b{color:#b3001b;font-weight:700}
+.mn{flex:none;width:20px;height:20px;border-radius:50%;background:#d4001f;color:#fff;font:700 11px/20px Archivo,system-ui,sans-serif;text-align:center;margin-top:1px}
+@media (max-width:700px){.wmap{display:none}}
 
 </style>
 </head>
@@ -599,7 +627,14 @@ world+=pinsSvg(out,wv,rw);
 let h='<div class="wmap wmapm">'+svg(wv,world,'Carte des infos du monde');
 if(cl.length){const zv=fit(cl,28);h+='<p class="zlab">Zoom sur la zone la plus chargée</p><div class="zin">'+svg(zv,pinsSvg(cl,zv,zv[2]*0.032),'Zoom sur la carte')+'</div>'}
 h+='<details class="mdet"><summary>Liste des '+pts.length+' lieux</summary><ol class="mleg">'+pts.map(([x,i],n)=>'<li><button class="mlg" data-i="'+i+'"><span class="mn">'+(n+1)+'</span><span><b>'+esc(x.tag)+'</b> '+esc(x.title)+'</span></button></li>').join('')+'</ol></details></div>';return h};
-const mapBlock=items=>{if(window.innerWidth<700)return "";const pts=items.filter(([x])=>x.geo);if(pts.length<2)return '';const PX=(lat,lon)=>[(lon+180)/360*1000,(90-lat)/180*500];const T=pts.map(([x])=>PX(x.geo[0],x.geo[1])),M=T.map(p=>p.slice());for(let it=0;it<80;it++)for(let a=0;a<M.length;a++)for(let c=a+1;c<M.length;c++){const dx=M[c][0]-M[a][0],dy=M[c][1]-M[a][1],dd=Math.hypot(dx,dy)||0.01;if(dd<27){const k=(27-dd)/2,ux=dx/dd||1,uy=dy/dd;M[a][0]-=ux*k;M[a][1]-=uy*k;M[c][0]+=ux*k;M[c][1]+=uy*k}}let vb='0 17 1000 394';if(window.innerWidth<700){const xs=T.map(p=>p[0]),ys=T.map(p=>p[1]);let x0=Math.min(...xs)-45,x1=Math.max(...xs)+45,y0=Math.min(...ys)-40,y1=Math.max(...ys)+40;let w=x1-x0,h=y1-y0;if(w<h*1.6){const nw=h*1.6;x0-=(nw-w)/2;w=nw}else{const nh=w/1.6;y0-=(nh-h)/2;h=nh}vb=x0.toFixed(0)+' '+y0.toFixed(0)+' '+w.toFixed(0)+' '+h.toFixed(0)}return '<div class="wmap"><svg viewBox="'+vb+'" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Carte des infos du monde"><path class="land" d="'+WORLD+'"/>'+pts.map(([x,i],n)=>{const [tx,ty]=T[n],[cx,cy]=M[n];const moved=Math.hypot(cx-tx,cy-ty)>3;return '<g class="mpt" data-i="'+i+'" tabindex="0" role="button" aria-label="'+esc(x.title)+'">'+(moved?'<line x1="'+tx.toFixed(1)+'" y1="'+ty.toFixed(1)+'" x2="'+cx.toFixed(1)+'" y2="'+cy.toFixed(1)+'"/><circle class="dot" cx="'+tx.toFixed(1)+'" cy="'+ty.toFixed(1)+'" r="2.5"/>':'<circle class="halo" cx="'+cx.toFixed(1)+'" cy="'+cy.toFixed(1)+'" r="16"/>')+'<circle class="pin" cx="'+cx.toFixed(1)+'" cy="'+cy.toFixed(1)+'" r="11"/><text x="'+cx.toFixed(1)+'" y="'+(cy+4.5).toFixed(1)+'" text-anchor="middle">'+(n+1)+'</text></g>'}).join('')+'</svg><ol class="mleg">'+pts.map(([x,i],n)=>'<li><button class="mlg" data-i="'+i+'"><span class="mn">'+(n+1)+'</span><span><b>'+esc(x.tag)+'</b> '+esc(x.title)+'</span></button></li>').join('')+'</ol></div>'};
+const mapBlock=items=>{if(window.innerWidth<700)return "";const R=[['Amériques',g=>g[1]<-30],['Europe',g=>g[0]>=36&&g[1]<45],['Moyen-Orient',g=>g[1]>=32&&g[1]<=60&&g[0]>=12&&g[0]<42],['Afrique',g=>g[0]<36&&g[1]<52],['Asie & Océanie',()=>true]];const reg=g=>R.findIndex(([,f])=>f(g));
+const pts=items.filter(([x])=>Array.isArray(x.geo)&&x.geo.length===2).map(p=>[p[0],p[1],reg(p[0].geo)]).sort((a,b)=>a[2]-b[2]);if(pts.length<2)return '';
+const PX=(lat,lon)=>[(lon+180)/360*1000,(90-lat)/180*500];const T=pts.map(([x])=>PX(x.geo[0],x.geo[1])),M=T.map(p=>p.slice());const r=12,gap=27;
+for(let it=0;it<120;it++)for(let a=0;a<M.length;a++)for(let c=a+1;c<M.length;c++){const dx=M[c][0]-M[a][0],dy=M[c][1]-M[a][1],dd=Math.hypot(dx,dy)||0.01;if(dd<gap){const k=(gap-dd)/2,ux=dx/dd||1,uy=dy/dd;M[a][0]-=ux*k;M[a][1]-=uy*k;M[c][0]+=ux*k;M[c][1]+=uy*k}}
+const svg='<svg viewBox="0 40 1000 368" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Carte des infos du monde"><path class="land" d="'+WORLD+'"/>'+pts.map(([x,i],n)=>{const [tx,ty]=T[n],[cx,cy]=M[n];const moved=Math.hypot(cx-tx,cy-ty)>3;return '<g class="mpt" data-i="'+i+'" tabindex="0" role="button" aria-label="'+esc(x.title)+'">'+(moved?'<line x1="'+tx.toFixed(1)+'" y1="'+ty.toFixed(1)+'" x2="'+cx.toFixed(1)+'" y2="'+cy.toFixed(1)+'"/><circle class="dot" cx="'+tx.toFixed(1)+'" cy="'+ty.toFixed(1)+'" r="2.5"/>':'<circle class="halo" cx="'+cx.toFixed(1)+'" cy="'+cy.toFixed(1)+'" r="15"/>')+'<circle class="pin" cx="'+cx.toFixed(1)+'" cy="'+cy.toFixed(1)+'" r="'+r+'" style="r:'+r+'px"/><text x="'+cx.toFixed(1)+'" y="'+(cy+4.2).toFixed(1)+'" text-anchor="middle">'+(n+1)+'</text></g>'}).join('')+'</svg>';
+let leg='',cur=-1;pts.forEach(([x,i,g],n)=>{if(g!==cur){if(cur>=0)leg+='</ol></div>';leg+='<div class="mcol"><h4 class="mreg">'+R[g][0]+'</h4><ol class="mleg">';cur=g}leg+='<li><button class="mlg" data-i="'+i+'"><span class="mn">'+(n+1)+'</span><span><b>'+esc(x.tag)+'</b> '+esc(x.title)+'</span></button></li>'});leg+='</ol></div>';
+return '<div class="wmap"><div class="wmap-m">'+svg+'</div><div class="wmap-l">'+leg+'</div></div>'};
+document.addEventListener('mouseover',e=>{const m=e.target.closest('.mpt,.mlg');document.querySelectorAll('.mpt.hl,.mlg.hl').forEach(x=>x.classList.remove('hl'));if(m)document.querySelectorAll('[data-i="'+m.dataset.i+'"]').forEach(x=>{if(x.matches('.mpt,.mlg'))x.classList.add('hl')})});
 
 staleCheck();load(CUR);edOpts();edStar();
 }
