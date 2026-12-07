@@ -19,9 +19,9 @@ Le site est construit par `build.py` à partir de `template.html` et d'un fichie
   - `src` : les sources.
   Ne mets PAS de champ `h` : `build.py` construit tout seul la courbe sur un mois à partir des éditions précédentes. Garde les mêmes libellés, sinon la courbe repart de zéro.
 - `figsNote` précise l'heure de clôture des cours.
-- `semaine` (**le dimanche uniquement**) : « La semaine en 5 minutes ». Format `{"period":"Semaine du … au …","title":"La semaine en 5 minutes","intro":"une phrase","items":[{"t":"titre","txt":"2-3 phrases","impact":"une phrase"}],"src":[…]}`. Mets 5 à 7 items : les infos qui ont vraiment compté dans la semaine, tous sujets confondus. Les autres jours, n'ajoute pas ce champ.
+- `semaine` (**le dimanche uniquement**) : « La semaine en 5 minutes ». Format `{"period":"Semaine du … au …","title":"La semaine en 5 minutes","intro":"une phrase","items":[{"t":"titre","txt":"2-3 phrases","impact":"une phrase"}],"src":[…]}`. Mets au moins 5 items : les infos qui ont vraiment compté dans la semaine, tous sujets confondus. Les autres jours, n'ajoute pas ce champ.
 - `essentiel` : **L'essentiel en 60 secondes**, 6 à 8 points d'une phrase. Ils couvrent les plus grosses infos de toutes les rubriques. `ref` vaut "lead" ou un morceau du titre de la fiche correspondante.
-- Rubriques avec fiches complètes : `monde` (6 à 8), `france` (4 à 6), `eco` (3 à 5), `tech` (5 à 6, dont l'Outil IA du jour), `science` (2 à 4), `culture` (2 à 4).
+- Rubriques avec fiches complètes, nombre **minimum** de fiches : `monde` (6), `france` (4), `eco` (3), `tech` (5, dont l'Outil IA du jour), `science` (2), `culture` (2). **Ce sont des minimums, jamais des plafonds** : dès qu'il y a d'autres infos vraiment marquantes, ajoute autant de fiches que nécessaire, dans toutes les rubriques (sport compris). Ne jamais écarter un événement important pour respecter un nombre.
 
 ### Fiche standard
 Le rendu affiche les champs dans cet ordre :
@@ -37,7 +37,7 @@ Le rendu affiche les champs dans cet ordre :
 - **monde** : les infos les plus importantes et marquantes du monde entier.
 - **france** : politique, société, économie française.
 - **eco** (Éco, business & marchés) : macroéconomie, marchés, et **business** (rachats, fusions-acquisitions, résultats d'entreprises, levées de fonds, nominations de patrons, faillites).
-- **tech** (Tech, IA & crypto) : rubrique prioritaire pour le lecteur. **5 à 6 fiches** chaque jour, avec ce mélange : 2 fiches IA (modèles, entreprises, régulation), 1 fiche crypto (marché, ETF, régulation, grands acteurs), 1 fiche tech / Big Tech, 1 fiche startup ou levée de fonds, plus **la fiche « Outil IA du jour »**.
+- **tech** (Tech, IA & crypto) : rubrique prioritaire pour le lecteur. **au moins 5 fiches** chaque jour (plus s'il y a de l'actu), avec au minimum ce mélange : 2 fiches IA (modèles, entreprises, régulation), 1 fiche crypto (marché, ETF, régulation, grands acteurs), 1 fiche tech / Big Tech, 1 fiche startup ou levée de fonds, plus **la fiche « Outil IA du jour »**.
 - **Carte du monde (ordinateur)** : chaque fiche `monde` doit avoir un champ `geo` = [latitude, longitude] du lieu principal de l'info (ville ou région précise, en degrés décimaux, ex. `"geo": [50.45, 30.52]` pour Kiev). Vérifie le signe : ouest et sud sont négatifs (Washington = [38.9, -77.04]). La carte n'apparaît que sur ordinateur.
 - **Outil IA du jour** (obligatoire, dernière fiche de `tech`) : `tag` = « 🛠️ Outil IA du jour ». Un outil ou une fonction d'IA réel, utilisable par un particulier ou un étudiant, **sorti ou mis à jour la veille** (le jour couvert par le brief). S'il n'y a vraiment aucune sortie notable ce jour-là, prends la plus récente des 7 derniers jours ET commence `text` par « Sorti le [date] » pour que le lecteur sache que ce n'est pas une actu du jour. `text` = ce que c'est et ce qu'il y a de nouveau ; `ctx` = les notions expliquées pour un débutant ; `impact` commence par « À quoi ça te sert : » avec un exemple concret ; `why` commence par « Comment l'essayer : » (où, gratuit ou payant, prix si connu) puis les limites. Source obligatoire (annonce officielle ou média tech). Jamais d'outil inventé ni de fonction non vérifiée ; ne pas reprendre un outil déjà présenté dans les 30 dernières éditions.
 - **science** (Science & santé) : découvertes, espace, médecine, santé publique. **Pas de climat.**
@@ -53,7 +53,7 @@ Le rendu affiche les champs dans cet ordre :
 
 ### Agenda (`agenda`) — « À surveiller »
 - Uniquement les **3 prochains jours** (le jour de l'édition et les 2 suivants). `when` vaut par exemple « Lun. 7 déc. ».
-- Champs : `when`, `time` (heure française), `tag`, `title`, `text`, `watch` (ce qu'il faut regarder, court), `impact`, `why`, `src`. Prévoir 4 à 8 rendez-vous vraiment importants.
+- Champs : `when`, `time` (heure française), `tag`, `title`, `text`, `watch` (ce qu'il faut regarder, court), `impact`, `why`, `src`. Prévoir au moins 4 rendez-vous vraiment importants, sans plafond.
 
 ## Vérification obligatoire avant publication
 Rien ne part en ligne sans ces deux contrôles. Ils sont faits si possible par un agent de vérification indépendant, qui n'a pas rédigé l'édition.
