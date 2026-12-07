@@ -39,6 +39,13 @@ titles=[t.strip().lower() for t in allt]
 d=[t for t in set(titles) if titles.count(t)>1]
 if d: errs.append('titres en double : '+' | '.join(d))
 if len(new['monde'])<5: errs.append('monde : moins de 5 infos, vérifie qu\'aucun événement majeur ne manque')
+SPORTS=['Foot','Basket','F1','Tennis']
+tags={x.get('tag') for x in new['sport']}
+abs_=new.get('sportAbsent') or {}
+for t in SPORTS:
+    if t not in tags and not str(abs_.get(t,'')).strip():
+        errs.append(f"sport : pas de fiche {t}. Ajoute-la, ou explique son absence dans sportAbsent (ex. \"{t}\": \"pas de match ce week-end\")")
+new.pop('sportAbsent',None)
 if errs: sys.exit('Contrôles échoués :\n- '+'\n- '.join(errs))
 cur=open(os.path.join(D,'index.html')).read()
 arch={}
