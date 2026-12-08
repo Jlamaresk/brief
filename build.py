@@ -45,6 +45,15 @@ for x in new['monde']:
     gg=x.get('geo')
     if not (isinstance(gg,list) and len(gg)==2 and all(isinstance(v,(int,float)) for v in gg) and -90<=gg[0]<=90 and -180<=gg[1]<=180):
         errs.append(f"monde « {x.get('title','')[:40]} » : champ geo [latitude, longitude] manquant ou invalide")
+for sec in REQ[5:]:
+    for x in new.get(sec,[]):
+        sd=x.get('sondage')
+        if sd is None: continue
+        if sec!='france' and 'présidentielle' not in (x.get('title','')+x.get('text','')).lower(): errs.append(f"{sec} « {x.get('title','')[:40]} » : un sondage ne va que dans une fiche sur la présidentielle")
+        rows=sd.get('rows') if isinstance(sd,dict) else None
+        if not (isinstance(rows,list) and len(rows)>=5 and all(isinstance(r,list) and len(r)==3 and isinstance(r[2],(int,float)) for r in rows)): errs.append(f"sondage « {x.get('title','')[:40]} » : il faut tous les candidats au format [nom, parti, score]")
+        elif not 90<=sum(r[2] for r in rows)<=101: errs.append(f"sondage « {x.get('title','')[:40]} » : les scores font {sum(r[2] for r in rows)} %, il manque des candidats ?")
+        if not (isinstance(sd,dict) and sd.get('inst') and sd.get('date') and str((sd.get('src') or {}).get('u','')).startswith('http')): errs.append(f"sondage « {x.get('title','')[:40]} » : institut, date ou source manquant")
 SPORTS=['Foot','Basket','F1','Tennis']
 tags={x.get('tag') for x in new['sport']}
 abs_=new.get('sportAbsent') or {}
