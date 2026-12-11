@@ -2228,32 +2228,112 @@
    {
     "t": "Les cryptos s'effondrent",
     "txt": "Le bitcoin est passé d'environ 61 000 $ lundi à près de 41 000 $ au plus bas samedi, après un record de retraits des fonds en bitcoin en novembre et des craintes sur le chiffrement face à l'IA. OpenAI et Anthropic ont tenté de rassurer.",
-    "impact": "Les épargnants exposés aux cryptos ont perdu près d'un tiers en une semaine, et la confiance dans le secteur est ébranlée."
+    "impact": "Les épargnants exposés aux cryptos ont perdu près d'un tiers en une semaine, et la confiance dans le secteur est ébranlée.",
+    "src": [
+     {
+      "n": "Decrypt",
+      "u": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion"
+     },
+     {
+      "n": "The Library (plus bas à 41 541 $)",
+      "u": "https://thelibraryestate.com/cryptocurrency-markets-global-crypto-morning-brief-bitcoin-falls-to-41541-in-asia-as-a-denied-cryptography-rumor-meets-3-7-billion-in-liquidations-dec-5-2026/"
+     },
+     {
+      "n": "CoinDesk",
+      "u": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
+     }
+    ]
    },
    {
     "t": "La bulle de l'IA inquiète",
     "txt": "Nvidia n'a pas publié ses comptes à temps et a perdu environ 8 % vendredi ; le Nasdaq a chuté de 2,4 % le même jour, effaçant les gains de la semaine. L'OCDE (Organisation de coopération et de développement économiques) a mis en garde contre un krach lié à l'IA.",
-    "impact": "Les marchés doutent que les centaines de milliards investis dans l'IA rapportent assez, ce qui menace toute la tech."
+    "impact": "Les marchés doutent que les centaines de milliards investis dans l'IA rapportent assez, ce qui menace toute la tech.",
+    "src": [
+     {
+      "n": "Motley Fool",
+      "u": "https://www.fool.com/investing/2026/12/04/why-nvidia-just-dropped-again/"
+     },
+     {
+      "n": "AP via La Nación",
+      "u": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
+     },
+     {
+      "n": "OCDE",
+      "u": "https://www.oecd.org/fr/publications/perspectives-economiques-de-l-ocde-volume-2026-numero-2_c58a2ff8-fr/full-report/editorial-growth-holds-but-with-thinner-buffers_1b0ae3ad"
+     }
+    ]
    },
    {
     "t": "Ormuz reste quasi fermé",
     "txt": "Un F-16 américain s'est abîmé près du détroit, cinq pétroliers ont explosé selon les Gardiens de la révolution, mais l'Iran dit avoir ouvert un dialogue avec ses voisins du Golfe à Doha.",
-    "impact": "Le pétrole reste cher tant que ce passage clé n'est pas rouvert."
+    "impact": "Le pétrole reste cher tant que ce passage clé n'est pas rouvert.",
+    "src": [
+     {
+      "n": "Reuters via Yahoo (F-16)",
+      "u": "https://sg.news.yahoo.com/latest-news-bulletin-december-5th-110015156.html"
+     },
+     {
+      "n": "Al Jazeera (5 pétroliers)",
+      "u": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+     },
+     {
+      "n": "Anadolu (Doha)",
+      "u": "https://aa.com.tr/en/world/morning-briefing-dec-6-2026/4149256"
+     }
+    ]
    },
    {
     "t": "Ukraine : pas de paix en vue",
     "txt": "Kiev a subi de lourdes frappes russes, une quarantaine de pays se sont unis à Paris contre la flotte fantôme qui transporte le pétrole russe, et la CIA ne voit pas de paix avant le printemps.",
-    "impact": "La guerre va passer l'hiver, et l'Europe durcit la pression économique sur Moscou."
+    "impact": "La guerre va passer l'hiver, et l'Europe durcit la pression économique sur Moscou.",
+    "src": [
+     {
+      "n": "Kyiv Independent",
+      "u": "https://kyivindependent.com/ukraine-war-latest-russia-bombards-kyiv-oblast-with-drones-on-third-day-of-terror-kills-6-people-and-injures-over-50/"
+     },
+     {
+      "n": "Al Jazeera (flotte fantôme)",
+      "u": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet"
+     },
+     {
+      "n": "Libnanews (CIA)",
+      "u": "https://libnanews.com/lessentiel-en-5-minutes-5-decembre-2026-12-h/"
+     }
+    ]
    },
    {
     "t": "Kim Jong Un en visite d'État en Chine",
     "txt": "Accueilli par Xi Jinping le 1er décembre, le dirigeant nord-coréen a effectué sa première visite d'État en Chine, présentée comme historique, avec des accords qualifiés d'importants.",
-    "impact": "Pékin et Pyongyang affichent leur rapprochement face aux États-Unis et à leurs alliés en Asie."
+    "impact": "Pékin et Pyongyang affichent leur rapprochement face aux États-Unis et à leurs alliés en Asie.",
+    "src": [
+     {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+     },
+     {
+      "n": "RFA",
+      "u": "https://rfa.org/english/korea/2026/12/02/north-korea-china-xi-kim-jong-un-state-visit/"
+     }
+    ]
    },
    {
     "t": "France : vie chère et course à 2027",
     "txt": "Huitième samedi de mobilisation contre la vie chère ; à droite, Bruno Retailleau se pose en candidat unique tandis que la percée de David Lisnard dans les sondages intrigue.",
-    "impact": "Le pouvoir d'achat s'impose comme le thème central de la présidentielle."
+    "impact": "Le pouvoir d'achat s'impose comme le thème central de la présidentielle.",
+    "src": [
+     {
+      "n": "Manifs en direct",
+      "u": "https://www.manifsendirect.fr/manifestation/5-decembre-2026/"
+     },
+     {
+      "n": "Revue de presse Presse Évasion (Lisnard)",
+      "u": "https://www.presse-evasion.fr/article/revue-presse-05-12-2026"
+     },
+     {
+      "n": "franceinfo (Retailleau)",
+      "u": "https://www.franceinfo.fr/elections/la-campagne-ne-prend-pas-ca-rame-raphael-glucksmann-peut-il-vraiment-compter-sur-ses-allies-du-ps-dans-sa-course-a-l-elysee_8313099.html"
+     }
+    ]
    }
   ],
   "fils": [
@@ -2287,28 +2367,6 @@
    {
     "d": "Nuit du 8 au 9 déc. :",
     "t": "demi-finales de la NBA Cup, avec les Spurs de Victor Wembanyama."
-   }
-  ],
-  "src": [
-   {
-    "n": "Option Finance",
-    "u": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-04-le-cac-40-stoppe-sa-serie-lia-questionne-encore.html"
-   },
-   {
-    "n": "ABC Bourse",
-    "u": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-cloture-en-baisse-vendredi-mais-gagne-2-9-sur-la-sem_707178"
-   },
-   {
-    "n": "AP via La Nación",
-    "u": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
-   },
-   {
-    "n": "EconoTimes",
-    "u": "https://econotimes.com/Bitcoin-Gains-2-74-in-December-as-2026-YTD-Loss-Reaches-32-1782183"
-   },
-   {
-    "n": "Al Jazeera",
-    "u": "https://www.aljazeera.com/"
    }
   ]
  }

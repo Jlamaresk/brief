@@ -60,6 +60,11 @@ abs_=new.get('sportAbsent') or {}
 for t in SPORTS:
     if t not in tags and not str(abs_.get(t,'')).strip():
         errs.append(f"sport : pas de fiche {t}. Ajoute-la, ou explique son absence dans sportAbsent (ex. \"{t}\": \"pas de match ce week-end\")")
+sem=new.get('semaine')
+if sem and str(new.get('date','')).lower().startswith('dimanche'):
+    for it in sem.get('items',[]):
+        if not it.get('src'): errs.append(f"semaine « {it.get('t','')[:40]} » : chaque item doit avoir ses sources (champ src)")
+        srcs(it,f"semaine « {it.get('t','')[:40]} »")
 new.pop('sportAbsent',None)
 if errs: sys.exit('Contrôles échoués :\n- '+'\n- '.join(errs))
 cur=open(os.path.join(D,'index.html')).read()
