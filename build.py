@@ -67,8 +67,12 @@ if sem and str(new.get('date','')).lower().startswith('dimanche'):
         srcs(it,f"semaine « {it.get('t','')[:40]} »")
 if not any('mème du jour' in str(x.get('tag','')).lower() for x in new['culture']): errs.append("culture : la fiche « 😂 Mème du jour » manque")
 for x in new['culture']:
-    im=x.get('img')
-    if im is not None and not (isinstance(im,dict) and str(im.get('u','')).startswith('http')): errs.append(f"culture « {x.get('title','')[:40]} » : img doit être {{\"u\":\"https://…\",\"alt\":…,\"credit\":…}}")
+    if 'mème du jour' not in str(x.get('tag','')).lower(): continue
+    im=x.get('img') or {}
+    u=str(im.get('u','')) if isinstance(im,dict) else ''
+    if not re.match(r'^memes/\d{4}-\d{2}-\d{2}\.jpg$',u): errs.append("culture « Mème du jour » : img.u doit être memes/AAAA-MM-JJ.jpg, une image copiée dans le dépôt (voir GUIDE)")
+    elif not os.path.isfile(os.path.join(D,u)): errs.append(f"culture « Mème du jour » : le fichier {u} n'existe pas dans le dépôt")
+    elif os.path.getsize(os.path.join(D,u))<5000: errs.append(f"culture « Mème du jour » : {u} est trop petit pour être une vraie image")
 new.pop('sportAbsent',None)
 if errs: sys.exit('Contrôles échoués :\n- '+'\n- '.join(errs))
 cur=open(os.path.join(D,'index.html')).read()
